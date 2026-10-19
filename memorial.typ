@@ -296,7 +296,7 @@
       affiliation: [UNESP],
       email: [marcel.ferreira\@unesp.br] ),
     ),
-  date: [2026-08-24],
+  date: [2026-10-19],
   lang: "pt",
   region: "BR",
   sectionnumbering: "1.1.a",
@@ -1081,7 +1081,7 @@ Ao longo da minha trajetória acadêmica, venho atuando como assessor ad hoc par
 
 + #link("https://www.sciencedirect.com/journal/life-sciences")[Life Sciences] - Desde 2023 (01 parecer);
 
-+ #link("https://www.frontiersin.org/journals/bioengineering-and-biotechnology")[Frontiers in Bioengineering and Biotechnology] - Desde 2023 (01 parecer);
++ #link("https://www.frontiersin.org/journals/bioengineering-and-biotechnology")[Frontiers in Bioengineering and Biotechnology] - Desde 2023 (03 parecer);
 
 + #link("https://link.springer.com/journal/12860")[BMC Molecular and Cell Biology] - Desde 2023 (01 parecer);
 
