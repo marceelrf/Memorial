@@ -296,7 +296,7 @@
       affiliation: [UNESP],
       email: [marcel.ferreira\@unesp.br] ),
     ),
-  date: [2026-10-19],
+  date: [2026-12-17],
   lang: "pt",
   region: "BR",
   sectionnumbering: "1.1.a",
@@ -827,25 +827,31 @@ A seguir, apresentam-se, em ordem cronológica de publicação, os artigos cient
 
 + #underline[#strong[Ferreira MR];];, Feltran GDS, Gomes AM, Vieira JCS, Santana GG, Silva MA, Santos EAAD, Zambuzzi WF. #emph[Mesenchymal Stem Cell Differentiation Induced by Lyophilized PRP During Early Osteogenesis];. Cell Biol Int. 2026 Jan;50(1):e70101. doi: #link("https://www.doi.org/10.1002/cbin.70101")[10.1002/cbin.70101];. Epub 2025 Nov 13. PMID: 41230788.
 
-+ Fernandes CJC, Foganholi da Silva RA, #underline[#strong[Ferreira MR];];, Zambuzzi WF. Venous Endothelial Cells Promote Osteoblast Differentiation More Effectively Than Arterial Cells via TGF-β/BMP9 and Notch Pathway-Related Gene Expression. Cell Biochemistry and Function. 2026;44:1--14. doi:#link("https://doi.org/10.1002/cbf.70160.")[10.1002/cbf.70160];.
++ Fernandes CJC, Foganholi da Silva RA, #underline[#strong[Ferreira MR];];, Zambuzzi WF. #emph[Venous Endothelial Cells Promote Osteoblast Differentiation More Effectively Than Arterial Cells via TGF-β/BMP9 and Notch Pathway-Related Gene Expression];. Cell Biochemistry and Function. 2026;44:1--14. doi:#link("https://doi.org/10.1002/cbf.70160.")[10.1002/cbf.70160];.
 
-+ Suter LC, de Almeida GS, dos Santos MLP, Carra MGJ, #underline[#strong[Ferreira MR];];, Saeki MJ, Zambuzzi WF. Cobalt-Doped Biphasic Calcium Phosphate Orchestrates Osteogenesis-Angiogenesis Signals via Hypoxia-Mimetic Signaling. J Biomed Mater Res A. 2026;114(4):e70070. doi: #link("www.doi.org/10.1002/jbm.a.70070")[10.1002/jbm.a.70070];.
++ Suter LC, de Almeida GS, dos Santos MLP, Carra MGJ, #underline[#strong[Ferreira MR];];, Saeki MJ, Zambuzzi WF. #emph[Cobalt-Doped Biphasic Calcium Phosphate Orchestrates Osteogenesis-Angiogenesis Signals via Hypoxia-Mimetic Signaling];. J Biomed Mater Res A. 2026;114(4):e70070. doi: #link("www.doi.org/10.1002/jbm.a.70070")[10.1002/jbm.a.70070];.
 
-+ Fioretto MN, #underline[#strong[Ferreira MR];];, Caxali GH, de Souza PV, Maciel FA, Ribeiro IT, Barata LA, Vieira ALS, Pires MP, Lemos LS, Mattos R, Delella FK, Scarano WR, Zambrano E, Justulin LA. Omics-based molecular signatures of adrenal, kidney, and lung development in male rat offspring exposed to maternal protein restriction. Clin Nutr. 2026;XX:106656. doi: #link("www.doi.org/10.1016/j.clnu.2026.106656")[10.1016/j.clnu.2026.106656];.
++ Fioretto MN, #underline[#strong[Ferreira MR];];, Caxali GH, de Souza PV, Maciel FA, Ribeiro IT, Barata LA, Vieira ALS, Pires MP, Lemos LS, Mattos R, Delella FK, Scarano WR, Zambrano E, Justulin LA. #emph[Omics-based molecular signatures of adrenal, kidney, and lung development in male rat offspring exposed to maternal protein restriction];. Clin Nutr. 2026;XX:106656. doi: #link("www.doi.org/10.1016/j.clnu.2026.106656")[10.1016/j.clnu.2026.106656];.
 
-+ Alvarez DAN, Ribeiro IT, Fioretto MN, Pires MP, Barata LA, Maciel FA, Portela LMF, Mattos R, Baptista HS, Vitali PM, Felipe VAA, #underline[#strong[Ferreira MR];];, Zambrano E, Boer PA, Justulin LA. Renal proteomics of male offspring exposed to maternal protein restriction: molecular, epigenetic, and nephron-specific signatures of metabolic programming. J Physiol Biochem. 2026;82:48. doi: #link("www.doi.org/10.1007/s13105-026-01189-9")[10.1007/s13105-026-01189-9];.
++ Alvarez DAN, Ribeiro IT, Fioretto MN, Pires MP, Barata LA, Maciel FA, Portela LMF, Mattos R, Baptista HS, Vitali PM, Felipe VAA, #underline[#strong[Ferreira MR];];, Zambrano E, Boer PA, Justulin LA. #emph[Renal proteomics of male offspring exposed to maternal protein restriction: molecular, epigenetic, and nephron-specific signatures of metabolic programming];. J Physiol Biochem. 2026;82:48. doi: #link("www.doi.org/10.1007/s13105-026-01189-9")[10.1007/s13105-026-01189-9];.
+
++ Peghinelli VV, De Sibio MT, #underline[#strong[Ferreira MR];];, Graceli JB, Camacho MC, Lourenço MM, Kossooski PHS, Androcioli VN, Siqueira JS, Domingues NT, De Marchi Júnior AF, Bravin MB, Nogueira CR. #emph[Bisphenol A, bisphenol F and DEHP remodel the transcriptome of a human 3D placenta model];. Biochem Biophys Res Commun. 2026;841:154725. doi: #link("https://doi.org/10.1016/j.bbrc.2026.154725")[10.1016/j.bbrc.2026.154725];.
+
++ Pagan LU, Gomes MJ, Gatto M, Mota GAF, Oliveira JPG, Damatto FC, Souza LM, Rodrigues EA, Santos ACC, Tukiyama GH, Campos DHS, #underline[#strong[Ferreira MR];];, Correa CR, Murata GM, Polegato BF, Okoshi MP, Okoshi K. #emph[Effects of SGLT2 inhibition on cardiac remodeling and heart failure development in aortic stenosis rats];. Mol Biomed. 2026;7(1):231. doi: #link("https://doi.org/10.1186/s43556-026-00642-x")[10.1186/s43556-026-00642-x];.
+
++ Pires MP, Fioretto MN, #underline[#strong[Ferreira MR];];, Ribeiro IT, Barata LA, Maciel FA, Lemos LS, Mattos R, Portela LMF, de Souza PV, Gomes LC, Cordeiro GM, Scarano WR, Boer PA, Gontijo JAR, Justulin LA. #emph[Maternal protein restriction programs the ageing kidney: proteomic signatures of early-life origin renal and metabolic dysfunction];. J Physiol. 2026;604:8636-8661. doi: #link("https://doi.org/10.1113/JP291758")[10.1113/JP291758];.
 
 == Análise Estatística das Publicações
 <análise-estatística-das-publicações>
-+ Número de publicações: 40.
++ Número de publicações: 43.
 
-+ Número de artigos completos em periódicos: 39.
++ Número de artigos completos em periódicos: 42.
 
-+ Número de citações: 632 (Google Scholar), 540 (ResearchGate), 502 (Scopus), 479 (ResearcherID).
++ Número de citações: 805 (Google Scholar), 695 (ResearchGate), 654 (Scopus), 625 (ResearcherID).
 
-+ Média de citações: 18,06 (Google Scholar), 15,43 (ResearchGate), 14,34 (Scopus), 13,31 (ResearcherID).
++ Média de citações: 18,72 (Google Scholar), 16,16 (ResearchGate), 15,21 (Scopus), 14,53 (ResearcherID).
 
-+ h-index: 14 (Google Scholar), 13 (ResearchGate), 13 (Scopus), 12 (ResearcherID).
++ h-index: 17 (Google Scholar), 15 (ResearchGate), 15 (Scopus), 14 (ResearcherID).
 
 == Contribuições Científicas
 <contribuições-científicas>
